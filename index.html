@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aleksandr Grachev</title>
+    <meta name="description" content="Aleks Grachev personal page">
+    <style>
+        :root {
+            --bg: #f6f1ea;
+            --text: #2b2825;
+            --muted: #8a8178;
+            --accent: #c07a5b;
+            --line: #e4dbd0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 56px 20px 80px;
+        }
+
+        .page {
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        h1,
+        h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-weight: 400;
+            letter-spacing: 0.01em;
+        }
+
+        h1 {
+            font-size: 40px;
+            line-height: 1.15;
+            margin-bottom: 8px;
+        }
+
+        .tagline {
+            color: var(--muted);
+            font-size: 17px;
+            margin-bottom: 40px;
+        }
+
+        section {
+            margin-bottom: 36px;
+        }
+
+        .label {
+            display: block;
+            font-size: 12px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 14px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        .interests {
+            list-style: none;
+            padding: 0;
+        }
+
+        .interests li {
+            position: relative;
+            padding-left: 18px;
+            margin-bottom: 6px;
+        }
+
+        .interests li::before {
+            content: "—";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid var(--line);
+            margin: 40px 0;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid rgba(192, 122, 91, 0.35);
+            transition: border-color 0.2s;
+        }
+
+        a:hover {
+            border-bottom-color: var(--accent);
+        }
+
+        .contacts p {
+            margin-bottom: 6px;
+        }
+
+        footer {
+            margin-top: 56px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            body {
+                padding-top: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="page">
+        <header>
+            <h1>Aleksandr Grachev</h1>
+            <p class="tagline">
+            <pre>
+                - You are a very fine person,
+                        Mr. ..., and I am very fond of you,
+                         but you are only quite a little fellow in a wide world after all!
+                - Thank goodness
+            </pre>
+
+            </p>
+        </header>
+
+        <section>
+            <span class="label">Обо мне</span>
+            <p>
+                По профессии: Scala, Akka, SQL, Spark...
+                Сейчас ищу работу. Смотрю в сторону Rust и Solana — но пока не взаимно.
+            </p>
+            <p>
+                А ещё я человек, и если не получилось, то я стараюсь.
+            </p>
+        </section>
+
+        <section>
+            <span class="label">Что люблю</span>
+            <ul class="interests">
+                <li>Долгие прогулки в тихих городках, в лесу, в горах</li>
+                <li>Мягкую йогу</li>
+                <li>Фантастику</li>
+            </ul>
+        </section>
+
+        <section>
+            <span class="label">О чем мечтаю</span>
+            <ul class="interests"></ul>
+            <li>Найти проект приносящий пользу людям</li>
+            <li>О путешествии в Индию и дальше...</li>
+            <li>Пройти путь Синдбада от 18°58′ с. ш. 72°50′ в. д. &nbsp; до &nbsp; 8°58′54″ ю. ш. 39°31′02″ в. д.
+            </li>
+        </section>
+
+
+        <hr>
+
+        <section class="contacts">
+            <span class="label">Email me</span>
+            <p><a href="mailto:alex.f.grach@gmail.com">alex.f.grach@gmail.com</a></p>
+            <!-- 
+                <p>Публичные поделки: <a href="https://github.com/Aleksandr-Grachev" target="_blank" rel="noopener">github.com/Aleksandr-Grachev</a></p>
+            -->
+        </section>
+
+        <footer>© Aleksandr Grachev</footer>
+    </main>
+</body>
+
+</html>
