@@ -184,7 +184,15 @@
 
         <section class="contacts">
             <span class="label">Email me</span>
-            <p><a href="mailto:alex.f.grach@gmail.com">alex.f.grach@gmail.com</a></p>
+            <p>
+                <a id="email-link"></a>
+                <script>
+                   const u = "alex.f.grach", d1 = "gmail", d0 = "com";
+                   const a = document.getElementById("email-link");
+                   a.href = "mailto:" + u + "@" + d1 + "."+ d0;
+                   a.textContent = u + "@" + d1 + "."+ d0;
+                </script>
+            </p>
             <!-- 
                 <p>Публичные поделки: <a href="https://github.com/Aleksandr-Grachev" target="_blank" rel="noopener">github.com/Aleksandr-Grachev</a></p>
             -->
